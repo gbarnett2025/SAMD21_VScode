@@ -28,6 +28,6 @@ jobs:
         with:
           name: samd21-firmware
           path: |
-            out/SAMD21_exploreProTEst/*.hex
-            out/SAMD21_exploreProTEst/*.elf
+            /home/runner/work/SAMD21_VScode/SAMD21_VScode/*.hex
+            /home/runner/work/SAMD21_VScode/SAMD21_VScode/*.elf
           if-no-files-found: error
