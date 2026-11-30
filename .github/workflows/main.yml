@@ -17,7 +17,7 @@ jobs:
         uses: usimd/setup-xc-action@v1
         with:
           compiler: xc32
-          version: "5.00" # Change to the XC32 version used by your project
+          version: "6.00" # Change to the XC32 version used by your project
           
       - name: Build firmware
         run: cmake -S cmake/SAMD21_exploreProTEst/default 
