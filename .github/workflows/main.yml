@@ -1,0 +1,33 @@
+on:
+  push:
+    branches:
+      - 'main*'
+      - 'master*'
+      - 'release*'
+      - 'FW-*'
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install XC32
+        uses: usimd/setup-xc-action@v1
+        with:
+          compiler: xc32
+          version: "5.00" # Change to the XC32 version used by your project
+          
+      - name: Build firmware
+        run: cmake -S cmake/SAMD21_exploreProTEst/default 
+
+      - name: Upload build output
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: samd21-firmware
+          path: |
+            out/SAMD21_exploreProTEst/*.hex
+            out/SAMD21_exploreProTEst/*.elf
+          if-no-files-found: error
