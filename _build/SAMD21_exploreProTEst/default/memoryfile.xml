@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <executable name="C:\Users\gbarnett\Documents\2026b\projects\SAMD21_vsCode\testproj\out\SAMD21_exploreProTEst\default.elf">
+    <memory name="program">
+      <units>bytes</units>
+      <length>262144</length>
+      <used>1436</used>
+      <free>260708</free>
+    </memory>
+    <memory name="data">
+      <units>bytes</units>
+      <length>32768</length>
+      <used>179</used>
+      <free>32589</free>
+    </memory>
+  </executable>
+</project>

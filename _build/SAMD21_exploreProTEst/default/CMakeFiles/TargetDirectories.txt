@@ -1,0 +1,5 @@
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/_build/SAMD21_exploreProTEst/default/CMakeFiles/SAMD21_exploreProTEst_default_default_XC32_compile.dir
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/_build/SAMD21_exploreProTEst/default/CMakeFiles/SAMD21_exploreProTEst_default_image_PK0PZC4h.dir
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/_build/SAMD21_exploreProTEst/default/CMakeFiles/SAMD21_exploreProTEst_default_Bin2Hex.dir
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/_build/SAMD21_exploreProTEst/default/CMakeFiles/edit_cache.dir
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/_build/SAMD21_exploreProTEst/default/CMakeFiles/rebuild_cache.dir

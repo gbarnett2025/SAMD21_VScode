@@ -1,0 +1,1296 @@
+
+default.elf:     file format elf32-littlearm
+
+Sections:
+Idx Name                                    Size      VMA       LMA       File off  Algn  Flags
+  0 .config_00804000                        00000004  00804000  00804000  00002000  2**0  CONTENTS, ALLOC, LOAD, READONLY, DATA, ABSOLUTE
+  1 .config_00804004                        00000004  00804004  00804004  00002004  2**0  CONTENTS, ALLOC, LOAD, READONLY, DATA, ABSOLUTE
+  2 .vectors                                000000b0  00000000  00000000  00001000  2**2  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .text                                   00000020  000000b0  000000b0  000010b0  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  4 .bss                                    00000000  20000000  20000000  00000000  2**0  ALLOC
+  5 .note                                   00000360  00000000  00000000  000030b4  2**2  CONTENTS, READONLY
+  6 .ARM.attributes                         0000002c  00000000  00000000  00003414  2**0  CONTENTS, READONLY
+  7 .comment                                00000035  00000000  00000000  00003440  2**0  CONTENTS, READONLY
+  8 .debug_info                             00003ee5  00000000  00000000  00003475  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+  9 .debug_abbrev                           000013e0  00000000  00000000  0000735a  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 10 .debug_aranges                          00000370  00000000  00000000  0000873a  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 11 .debug_ranges                           000002c8  00000000  00000000  00008aaa  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 12 .debug_line                             00002974  00000000  00000000  00008d72  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 13 .debug_str                              00002598  00000000  00000000  0000b6e6  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 14 .debug_frame                            0000056c  00000000  00000000  0000dc80  2**2  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 15 .debug_loc                              000012f5  00000000  00000000  0000e1ec  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 16 .bss%1                                  00000050  20000000  20000000  00003000  2**2  ALLOC
+ 17 .bss.sercom3USARTObj%2                  00000030  20000050  20000050  00003000  2**2  ALLOC
+ 18 .bss%3                                  0000001c  20000080  20000080  00003000  2**2  ALLOC
+ 19 .bss%4                                  00000004  2000009c  2000009c  00003000  2**2  ALLOC
+ 20 .bss%5                                  00000004  200000a0  200000a0  00003000  2**2  ALLOC
+ 21 .data.buffer%6                          0000000f  200000a4  200000a4  000030a4  2**2  CONTENTS, ALLOC, LOAD, DATA, MCHP_NOLOAD
+ 22 .text.CLOCK_Initialize%7                0000008c  000000d0  000000d0  000010d0  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 23 .text.SERCOM3_USART_ISR_TX_Handler%8    00000080  0000015c  0000015c  0000115c  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 24 .text.SERCOM3_USART_Write%9             00000074  000001dc  000001dc  000011dc  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 25 .text.SERCOM3_USART_ISR_ERR_Handler%10  00000060  00000250  00000250  00001250  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 26 .dinit%11                               00000060  000002b0  000002b0  000012b0  2**2  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 27 .text.__libc_start_init%12              0000005c  00000310  00000310  00001310  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 28 .text.SERCOM3_USART_Initialize%13       00000054  0000036c  0000036c  0000136c  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 29 .text%14                                00000048  000003c0  000003c0  000013c0  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 30 .text.Reset_Handler%15                  00000048  00000408  00000408  00001408  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 31 .text.SERCOM3_USART_InterruptHandler%16 00000040  00000450  00000450  00001450  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 32 .text.__pic32c_data_initialization%17   00000038  00000490  00000490  00001490  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 33 .text.SYS_Initialize%18                 00000024  000004c8  000004c8  000014c8  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 34 .text.NVIC_Initialize%19                00000024  000004ec  000004ec  000014ec  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 35 .text.__dinit_copy%20                   0000001e  00000510  00000510  00001510  2**1  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 36 .text.main%21                           00000018  00000530  00000530  00001530  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 37 .text.PORT_Initialize%22                00000014  00000548  00000548  00001548  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 38 .rodata%23                              00000014  0000055c  0000055c  0000155c  2**2  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 39 .text.__dinit_clear%24                  00000012  00000570  00000570  00001570  2**1  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 40 .text.NVMCTRL_Initialize%25             0000000c  00000584  00000584  00001584  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 41 .text.__dummy_decompress%26             00000004  00000590  00000590  00001590  2**1  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 42 .text.NonMaskableInt_Handler%27         00000002  0000052e  0000052e  0000152e  2**1  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 43 .text.HardFault_Handler%28              00000002  00000582  00000582  00001582  2**1  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 44 .text.Dummy_Handler%29                  00000002  00000594  00000594  00001594  2**1  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 45 .text.Dummy_App_Func%30                 00000002  00000596  00000596  00001596  2**1  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 46 .text.__dummy_init_tls%31               00000002  00000598  00000598  00001598  2**1  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 47 .text.__dummy%32                        00000002  0000059a  0000059a  0000159a  2**1  CONTENTS, ALLOC, LOAD, READONLY, CODE
+
+Disassembly of section .text:
+
+000000b0 <_init>:
+_init():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:223 (discriminator 1)
+            SERCOM3_REGS->USART_INT.SERCOM_CTRLA =  (SERCOM3_REGS->USART_INT.SERCOM_CTRLA & ~(SERCOM_USART_INT_CTRLA_SAMPR_Msk | SERCOM_USART_INT_CTRLA_FORM_Msk)) | SERCOM_USART_INT_CTRLA_FORM(0x1UL) | SERCOM_USART_INT_CTRLA_SAMPR((uint32_t)sampleRate); 
+            SERCOM3_REGS->USART_INT.SERCOM_CTRLB = (SERCOM3_REGS->USART_INT.SERCOM_CTRLB & ~(SERCOM_USART_INT_CTRLB_CHSIZE_Msk | SERCOM_USART_INT_CTRLB_SBMODE_Msk | SERCOM_USART_INT_CTRLB_PMODE_Msk)) | (uint32_t) serialSetup->dataWidth | (uint32_t) serialSetup->stopBits | (uint32_t) serialSetup->parity ;
+        }
+
+        /* Wait for sync */
+        while((SERCOM3_REGS->USART_INT.SERCOM_SYNCBUSY) != 0U)
+  b0:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+  b2:	46c0      	nop			@ (mov r8, r8)
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:229
+        {
+            /* Do nothing */
+        }
+
+        /* Enable the USART after the configurations */
+        SERCOM3_REGS->USART_INT.SERCOM_CTRLA |= SERCOM_USART_INT_CTRLA_ENABLE_Msk;
+  b4:	bcf8      	pop	{r3, r4, r5, r6, r7}
+  b6:	bc08      	pop	{r3}
+  b8:	469e      	mov	lr, r3
+  ba:	4770      	bx	lr
+
+000000bc <__frame_dummy_init_array_entry>:
+__preinit_array_end():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:229
+  bc:	03e9 0000                                   ....
+
+000000c0 <_fini>:
+_fini():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:232 (discriminator 1)
+
+        /* Wait for sync */
+        while((SERCOM3_REGS->USART_INT.SERCOM_SYNCBUSY) != 0U)
+  c0:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+__init_array_end():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:232 (discriminator 1)
+  c2:	46c0      	nop			@ (mov r8, r8)
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:237
+        {
+            /* Do nothing */
+        }
+
+        setupStatus = true;
+  c4:	bcf8      	pop	{r3, r4, r5, r6, r7}
+  c6:	bc08      	pop	{r3}
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:186
+            sampleCount = 8U;
+  c8:	469e      	mov	lr, r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:185
+            sampleRate = 2U;
+  ca:	4770      	bx	lr
+
+000000cc <__do_global_dtors_aux_fini_array_entry>:
+__fini_array_start():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:185
+  cc:	03c1 0000                                   ....
+
+Disassembly of section .text.CLOCK_Initialize%7:
+
+000000d0 <CLOCK_Initialize>:
+SYSCTRL_Initialize():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:47
+#include "device.h"
+#include "interrupts.h"
+
+static void SYSCTRL_Initialize(void)
+{
+    SYSCTRL_REGS->SYSCTRL_OSC32K = 0x0U;
+  d0:	4b1b      	ldr	r3, [pc, #108]	@ (140 <__MIN_STACK_SIZE+0x40>)
+  d2:	2200      	movs	r2, #0
+  d4:	619a      	str	r2, [r3, #24]
+DFLL_Initialize():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:54
+
+
+static void DFLL_Initialize(void)
+{
+    /****************** DFLL Initialization  *********************************/
+    SYSCTRL_REGS->SYSCTRL_DFLLCTRL &= (uint16_t)(~SYSCTRL_DFLLCTRL_ONDEMAND_Msk);
+  d6:	8c9a      	ldrh	r2, [r3, #36]	@ 0x24
+  d8:	2180      	movs	r1, #128	@ 0x80
+  da:	438a      	bics	r2, r1
+  dc:	849a      	strh	r2, [r3, #36]	@ 0x24
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:56 (discriminator 1)
+
+    while((SYSCTRL_REGS->SYSCTRL_PCLKSR & SYSCTRL_PCLKSR_DFLLRDY_Msk) != SYSCTRL_PCLKSR_DFLLRDY_Msk)
+  de:	0019      	movs	r1, r3
+  e0:	2210      	movs	r2, #16
+  e2:	68cb      	ldr	r3, [r1, #12]
+  e4:	421a      	tst	r2, r3
+  e6:	d0fc      	beq.n	e2 <CLOCK_Initialize+0x12>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:62
+    {
+        /* Waiting for the Ready state */
+    }
+
+    /*Load Calibration Value*/
+    uint32_t calibCoarse = (((*((uint32_t*)0x00806020U + 1U)) >> 26U ) & 0x3FU);
+  e8:	4b16      	ldr	r3, [pc, #88]	@ (144 <__MIN_STACK_SIZE+0x44>)
+  ea:	681b      	ldr	r3, [r3, #0]
+  ec:	0e9b      	lsrs	r3, r3, #26
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:63
+    calibCoarse = (((calibCoarse) == 0x3FU) ? 0x1FU : (calibCoarse));
+  ee:	2b3f      	cmp	r3, #63	@ 0x3f
+  f0:	d024      	beq.n	13c <__MIN_STACK_SIZE+0x3c>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:65
+
+    SYSCTRL_REGS->SYSCTRL_DFLLVAL = SYSCTRL_DFLLVAL_COARSE(calibCoarse) | SYSCTRL_DFLLVAL_FINE(512U);
+  f2:	029b      	lsls	r3, r3, #10
+  f4:	2280      	movs	r2, #128	@ 0x80
+  f6:	0092      	lsls	r2, r2, #2
+  f8:	4313      	orrs	r3, r2
+  fa:	4a11      	ldr	r2, [pc, #68]	@ (140 <__MIN_STACK_SIZE+0x40>)
+  fc:	6293      	str	r3, [r2, #40]	@ 0x28
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:67 (discriminator 1)
+
+    while((SYSCTRL_REGS->SYSCTRL_PCLKSR & SYSCTRL_PCLKSR_DFLLRDY_Msk) != SYSCTRL_PCLKSR_DFLLRDY_Msk)
+  fe:	0011      	movs	r1, r2
+ 100:	2210      	movs	r2, #16
+ 102:	68cb      	ldr	r3, [r1, #12]
+ 104:	421a      	tst	r2, r3
+ 106:	d0fc      	beq.n	102 <__MIN_STACK_SIZE+0x2>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:73
+    {
+        /* Waiting for the Ready state */
+    }
+
+    /* Configure DFLL    */
+    SYSCTRL_REGS->SYSCTRL_DFLLCTRL = SYSCTRL_DFLLCTRL_ENABLE_Msk ;
+ 108:	4b0d      	ldr	r3, [pc, #52]	@ (140 <__MIN_STACK_SIZE+0x40>)
+ 10a:	2202      	movs	r2, #2
+ 10c:	849a      	strh	r2, [r3, #36]	@ 0x24
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:75 (discriminator 1)
+
+    while((SYSCTRL_REGS->SYSCTRL_PCLKSR & SYSCTRL_PCLKSR_DFLLRDY_Msk) != SYSCTRL_PCLKSR_DFLLRDY_Msk)
+ 10e:	0019      	movs	r1, r3
+ 110:	320e      	adds	r2, #14
+ 112:	68cb      	ldr	r3, [r1, #12]
+ 114:	421a      	tst	r2, r3
+ 116:	d0fc      	beq.n	112 <__MIN_STACK_SIZE+0x12>
+GCLK0_Initialize():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:86
+
+
+static void GCLK0_Initialize(void)
+{
+
+    GCLK_REGS->GCLK_GENCTRL = GCLK_GENCTRL_SRC(7U) | GCLK_GENCTRL_GENEN_Msk | GCLK_GENCTRL_ID(0U);
+ 118:	4b0b      	ldr	r3, [pc, #44]	@ (148 <__MIN_STACK_SIZE+0x48>)
+ 11a:	4a0c      	ldr	r2, [pc, #48]	@ (14c <__MIN_STACK_SIZE+0x4c>)
+ 11c:	605a      	str	r2, [r3, #4]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:88 (discriminator 1)
+
+    while((GCLK_REGS->GCLK_STATUS & GCLK_STATUS_SYNCBUSY_Msk) == GCLK_STATUS_SYNCBUSY_Msk)
+ 11e:	001a      	movs	r2, r3
+ 120:	7853      	ldrb	r3, [r2, #1]
+ 122:	b25b      	sxtb	r3, r3
+ 124:	2b00      	cmp	r3, #0
+ 126:	dbfb      	blt.n	120 <__MIN_STACK_SIZE+0x20>
+CLOCK_Initialize():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:108
+    DFLL_Initialize();
+    GCLK0_Initialize();
+
+
+    /* Selection of the Generator and write Lock for SERCOM3_CORE */
+    GCLK_REGS->GCLK_CLKCTRL = GCLK_CLKCTRL_ID(23U) | GCLK_CLKCTRL_GEN(0x0U)  | GCLK_CLKCTRL_CLKEN_Msk;
+ 128:	4b07      	ldr	r3, [pc, #28]	@ (148 <__MIN_STACK_SIZE+0x48>)
+ 12a:	4a09      	ldr	r2, [pc, #36]	@ (150 <__MIN_STACK_SIZE+0x50>)
+ 12c:	805a      	strh	r2, [r3, #2]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:111
+
+    /* Configure the APBC Bridge Clocks */
+    PM_REGS->PM_APBCMASK = 0x10020U;
+ 12e:	4b09      	ldr	r3, [pc, #36]	@ (154 <__MIN_STACK_SIZE+0x54>)
+ 130:	4a09      	ldr	r2, [pc, #36]	@ (158 <__MIN_STACK_SIZE+0x58>)
+ 132:	621a      	str	r2, [r3, #32]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:115
+
+
+    /*Disable RC oscillator*/
+    SYSCTRL_REGS->SYSCTRL_OSC8M = 0x0U;
+ 134:	4b02      	ldr	r3, [pc, #8]	@ (140 <__MIN_STACK_SIZE+0x40>)
+ 136:	2200      	movs	r2, #0
+ 138:	621a      	str	r2, [r3, #32]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:118
+
+
+}
+ 13a:	4770      	bx	lr
+DFLL_Initialize():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/clock/plib_clock.c:63 (discriminator 2)
+    calibCoarse = (((calibCoarse) == 0x3FU) ? 0x1FU : (calibCoarse));
+ 13c:	3b20      	subs	r3, #32
+ 13e:	e7d8      	b.n	f2 <CLOCK_Initialize+0x22>
+ 140:	40000800 	.word	0x40000800
+ 144:	00806024 	.word	0x00806024
+ 148:	40000c00 	.word	0x40000c00
+ 14c:	00010700 	.word	0x00010700
+ 150:	00004017 	.word	0x00004017
+ 154:	40000400 	.word	0x40000400
+ 158:	00010020 	.word	0x00010020
+
+Disassembly of section .text.SERCOM3_USART_ISR_TX_Handler%8:
+
+0000015c <SERCOM3_USART_ISR_TX_Handler>:
+SERCOM3_USART_ISR_TX_Handler():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:408
+    }
+}
+
+
+static void __attribute__((used)) SERCOM3_USART_ISR_TX_Handler( void )
+{
+ 15c:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:411
+    bool  dataRegisterEmpty;
+    bool  dataAvailable;
+    if(sercom3USARTObj.txBusyStatus == true)
+ 15e:	4b1d      	ldr	r3, [pc, #116]	@ (1d4 <SERCOM3_USART_ISR_TX_Handler+0x78>)
+ 160:	7d1b      	ldrb	r3, [r3, #20]
+ 162:	2b00      	cmp	r3, #0
+ 164:	d034      	beq.n	1d0 <SERCOM3_USART_ISR_TX_Handler+0x74>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:413
+    {
+        size_t txProcessedSize = sercom3USARTObj.txProcessedSize;
+ 166:	4a1b      	ldr	r2, [pc, #108]	@ (1d4 <SERCOM3_USART_ISR_TX_Handler+0x78>)
+ 168:	6893      	ldr	r3, [r2, #8]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:415
+
+        dataAvailable = (txProcessedSize < sercom3USARTObj.txSize);
+ 16a:	6851      	ldr	r1, [r2, #4]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:416
+        dataRegisterEmpty = ((SERCOM3_REGS->USART_INT.SERCOM_INTFLAG & SERCOM_USART_INT_INTFLAG_DRE_Msk) == SERCOM_USART_INT_INTFLAG_DRE_Msk);
+ 16c:	4a1a      	ldr	r2, [pc, #104]	@ (1d8 <SERCOM3_USART_ISR_TX_Handler+0x7c>)
+ 16e:	7e12      	ldrb	r2, [r2, #24]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:418
+
+        while(dataRegisterEmpty && dataAvailable)
+ 170:	07d2      	lsls	r2, r2, #31
+ 172:	d51a      	bpl.n	1aa <SERCOM3_USART_ISR_TX_Handler+0x4e>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:418 (discriminator 1)
+ 174:	4299      	cmp	r1, r3
+ 176:	d918      	bls.n	1aa <SERCOM3_USART_ISR_TX_Handler+0x4e>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:420
+        {
+            if (((SERCOM3_REGS->USART_INT.SERCOM_CTRLB & SERCOM_USART_INT_CTRLB_CHSIZE_Msk) >> SERCOM_USART_INT_CTRLB_CHSIZE_Pos) != 0x01U)
+ 178:	4917      	ldr	r1, [pc, #92]	@ (1d8 <SERCOM3_USART_ISR_TX_Handler+0x7c>)
+ 17a:	2507      	movs	r5, #7
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:428
+                SERCOM3_REGS->USART_INT.SERCOM_DATA = ((uint8_t*)sercom3USARTObj.txBuffer)[txProcessedSize];
+            }
+            else
+            {
+                /* 9-bit mode */
+                SERCOM3_REGS->USART_INT.SERCOM_DATA = ((uint16_t*)sercom3USARTObj.txBuffer)[txProcessedSize];
+ 17c:	4f15      	ldr	r7, [pc, #84]	@ (1d4 <SERCOM3_USART_ISR_TX_Handler+0x78>)
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:423
+                SERCOM3_REGS->USART_INT.SERCOM_DATA = ((uint8_t*)sercom3USARTObj.txBuffer)[txProcessedSize];
+ 17e:	003e      	movs	r6, r7
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:433
+            }
+            /* Increment processed size */
+            txProcessedSize++;
+
+            dataAvailable = (txProcessedSize < sercom3USARTObj.txSize);
+ 180:	003c      	movs	r4, r7
+ 182:	e00a      	b.n	19a <SERCOM3_USART_ISR_TX_Handler+0x3e>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:428
+                SERCOM3_REGS->USART_INT.SERCOM_DATA = ((uint16_t*)sercom3USARTObj.txBuffer)[txProcessedSize];
+ 184:	683a      	ldr	r2, [r7, #0]
+ 186:	0058      	lsls	r0, r3, #1
+ 188:	5a82      	ldrh	r2, [r0, r2]
+ 18a:	850a      	strh	r2, [r1, #40]	@ 0x28
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:431
+            txProcessedSize++;
+ 18c:	3301      	adds	r3, #1
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:433
+            dataAvailable = (txProcessedSize < sercom3USARTObj.txSize);
+ 18e:	6860      	ldr	r0, [r4, #4]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:434
+            dataRegisterEmpty = ((SERCOM3_REGS->USART_INT.SERCOM_INTFLAG & SERCOM_USART_INT_INTFLAG_DRE_Msk) == SERCOM_USART_INT_INTFLAG_DRE_Msk);
+ 190:	7e0a      	ldrb	r2, [r1, #24]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:418
+        while(dataRegisterEmpty && dataAvailable)
+ 192:	07d2      	lsls	r2, r2, #31
+ 194:	d509      	bpl.n	1aa <SERCOM3_USART_ISR_TX_Handler+0x4e>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:418 (discriminator 1)
+ 196:	4298      	cmp	r0, r3
+ 198:	d907      	bls.n	1aa <SERCOM3_USART_ISR_TX_Handler+0x4e>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:420
+            if (((SERCOM3_REGS->USART_INT.SERCOM_CTRLB & SERCOM_USART_INT_CTRLB_CHSIZE_Msk) >> SERCOM_USART_INT_CTRLB_CHSIZE_Pos) != 0x01U)
+ 19a:	684a      	ldr	r2, [r1, #4]
+ 19c:	402a      	ands	r2, r5
+ 19e:	2a01      	cmp	r2, #1
+ 1a0:	d0f0      	beq.n	184 <SERCOM3_USART_ISR_TX_Handler+0x28>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:423
+                SERCOM3_REGS->USART_INT.SERCOM_DATA = ((uint8_t*)sercom3USARTObj.txBuffer)[txProcessedSize];
+ 1a2:	6832      	ldr	r2, [r6, #0]
+ 1a4:	5cd2      	ldrb	r2, [r2, r3]
+ 1a6:	850a      	strh	r2, [r1, #40]	@ 0x28
+ 1a8:	e7f0      	b.n	18c <SERCOM3_USART_ISR_TX_Handler+0x30>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:437
+        }
+
+        sercom3USARTObj.txProcessedSize = txProcessedSize;
+ 1aa:	4a0a      	ldr	r2, [pc, #40]	@ (1d4 <SERCOM3_USART_ISR_TX_Handler+0x78>)
+ 1ac:	6093      	str	r3, [r2, #8]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:439
+
+        if(txProcessedSize >= sercom3USARTObj.txSize)
+ 1ae:	6852      	ldr	r2, [r2, #4]
+ 1b0:	429a      	cmp	r2, r3
+ 1b2:	d80d      	bhi.n	1d0 <SERCOM3_USART_ISR_TX_Handler+0x74>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:441
+        {
+            sercom3USARTObj.txBusyStatus = false;
+ 1b4:	4b07      	ldr	r3, [pc, #28]	@ (1d4 <SERCOM3_USART_ISR_TX_Handler+0x78>)
+ 1b6:	2200      	movs	r2, #0
+ 1b8:	751a      	strb	r2, [r3, #20]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:442
+            sercom3USARTObj.txSize = 0U;
+ 1ba:	605a      	str	r2, [r3, #4]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:443
+            SERCOM3_REGS->USART_INT.SERCOM_INTENCLR = (uint8_t)SERCOM_USART_INT_INTENCLR_DRE_Msk;
+ 1bc:	4a06      	ldr	r2, [pc, #24]	@ (1d8 <SERCOM3_USART_ISR_TX_Handler+0x7c>)
+ 1be:	2101      	movs	r1, #1
+ 1c0:	7511      	strb	r1, [r2, #20]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:445
+
+            if(sercom3USARTObj.txCallback != NULL)
+ 1c2:	68db      	ldr	r3, [r3, #12]
+ 1c4:	2b00      	cmp	r3, #0
+ 1c6:	d003      	beq.n	1d0 <SERCOM3_USART_ISR_TX_Handler+0x74>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:447
+            {
+                uintptr_t txContext = sercom3USARTObj.txContext;
+ 1c8:	4b02      	ldr	r3, [pc, #8]	@ (1d4 <SERCOM3_USART_ISR_TX_Handler+0x78>)
+ 1ca:	6918      	ldr	r0, [r3, #16]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:448
+                sercom3USARTObj.txCallback(txContext);
+ 1cc:	68db      	ldr	r3, [r3, #12]
+ 1ce:	4798      	blx	r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:452
+            }
+        }
+    }
+}
+ 1d0:	bdf8      	pop	{r3, r4, r5, r6, r7, pc}
+ 1d2:	46c0      	nop			@ (mov r8, r8)
+ 1d4:	20000050 	.word	0x20000050
+ 1d8:	42001400 	.word	0x42001400
+
+Disassembly of section .text.SERCOM3_USART_Write%9:
+
+000001dc <SERCOM3_USART_Write>:
+SERCOM3_USART_Write():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:304
+{
+ 1dc:	b570      	push	{r4, r5, r6, lr}
+ 1de:	1e04      	subs	r4, r0, #0
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:308
+    if(buffer != NULL)
+ 1e0:	d02f      	beq.n	242 <__MIN_HEAP_SIZE+0x42>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:310
+        if(sercom3USARTObj.txBusyStatus == false)
+ 1e2:	4b19      	ldr	r3, [pc, #100]	@ (248 <__MIN_HEAP_SIZE+0x48>)
+ 1e4:	7d1b      	ldrb	r3, [r3, #20]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:305
+    bool writeStatus      = false;
+ 1e6:	2000      	movs	r0, #0
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:310
+        if(sercom3USARTObj.txBusyStatus == false)
+ 1e8:	2b00      	cmp	r3, #0
+ 1ea:	d129      	bne.n	240 <__MIN_HEAP_SIZE+0x40>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:312
+            sercom3USARTObj.txBuffer = buffer;
+ 1ec:	4b16      	ldr	r3, [pc, #88]	@ (248 <__MIN_HEAP_SIZE+0x48>)
+ 1ee:	601c      	str	r4, [r3, #0]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:313
+            sercom3USARTObj.txSize = size;
+ 1f0:	6059      	str	r1, [r3, #4]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:314
+            sercom3USARTObj.txBusyStatus = true;
+ 1f2:	2201      	movs	r2, #1
+ 1f4:	751a      	strb	r2, [r3, #20]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:316
+            size_t txSize = sercom3USARTObj.txSize;
+ 1f6:	6858      	ldr	r0, [r3, #4]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:319
+            while (((SERCOM3_REGS->USART_INT.SERCOM_INTFLAG & SERCOM_USART_INT_INTFLAG_DRE_Msk) == SERCOM_USART_INT_INTFLAG_DRE_Msk) &&
+ 1f8:	4b14      	ldr	r3, [pc, #80]	@ (24c <__MIN_HEAP_SIZE+0x4c>)
+ 1fa:	7e1b      	ldrb	r3, [r3, #24]
+ 1fc:	07db      	lsls	r3, r3, #31
+ 1fe:	d516      	bpl.n	22e <__MIN_HEAP_SIZE+0x2e>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:319 (discriminator 1)
+ 200:	2800      	cmp	r0, #0
+ 202:	d017      	beq.n	234 <__MIN_HEAP_SIZE+0x34>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:306
+    uint32_t processedSize = 0U;
+ 204:	2300      	movs	r3, #0
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:322
+                if (((SERCOM3_REGS->USART_INT.SERCOM_CTRLB & SERCOM_USART_INT_CTRLB_CHSIZE_Msk) >> SERCOM_USART_INT_CTRLB_CHSIZE_Pos) != 0x01U)
+ 206:	4911      	ldr	r1, [pc, #68]	@ (24c <__MIN_HEAP_SIZE+0x4c>)
+ 208:	2607      	movs	r6, #7
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:319
+            while (((SERCOM3_REGS->USART_INT.SERCOM_INTFLAG & SERCOM_USART_INT_INTFLAG_DRE_Msk) == SERCOM_USART_INT_INTFLAG_DRE_Msk) &&
+ 20a:	2501      	movs	r5, #1
+ 20c:	e007      	b.n	21e <__MIN_HEAP_SIZE+0x1e>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:325
+                    SERCOM3_REGS->USART_INT.SERCOM_DATA = ((uint8_t*)(buffer))[processedSize];
+ 20e:	5ce2      	ldrb	r2, [r4, r3]
+ 210:	850a      	strh	r2, [r1, #40]	@ 0x28
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:332
+                processedSize += 1U;
+ 212:	3301      	adds	r3, #1
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:319
+            while (((SERCOM3_REGS->USART_INT.SERCOM_INTFLAG & SERCOM_USART_INT_INTFLAG_DRE_Msk) == SERCOM_USART_INT_INTFLAG_DRE_Msk) &&
+ 214:	7e0a      	ldrb	r2, [r1, #24]
+ 216:	422a      	tst	r2, r5
+ 218:	d00b      	beq.n	232 <__MIN_HEAP_SIZE+0x32>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:319 (discriminator 1)
+ 21a:	4298      	cmp	r0, r3
+ 21c:	d00a      	beq.n	234 <__MIN_HEAP_SIZE+0x34>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:322
+                if (((SERCOM3_REGS->USART_INT.SERCOM_CTRLB & SERCOM_USART_INT_CTRLB_CHSIZE_Msk) >> SERCOM_USART_INT_CTRLB_CHSIZE_Pos) != 0x01U)
+ 21e:	684a      	ldr	r2, [r1, #4]
+ 220:	4032      	ands	r2, r6
+ 222:	2a01      	cmp	r2, #1
+ 224:	d1f3      	bne.n	20e <__MIN_HEAP_SIZE+0xe>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:330
+                    SERCOM3_REGS->USART_INT.SERCOM_DATA = ((uint16_t*)(buffer))[processedSize];
+ 226:	005a      	lsls	r2, r3, #1
+ 228:	5aa2      	ldrh	r2, [r4, r2]
+ 22a:	850a      	strh	r2, [r1, #40]	@ 0x28
+ 22c:	e7f1      	b.n	212 <__MIN_HEAP_SIZE+0x12>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:306
+    uint32_t processedSize = 0U;
+ 22e:	2000      	movs	r0, #0
+ 230:	e000      	b.n	234 <__MIN_HEAP_SIZE+0x34>
+ 232:	0018      	movs	r0, r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:334
+            sercom3USARTObj.txProcessedSize = processedSize;
+ 234:	4b04      	ldr	r3, [pc, #16]	@ (248 <__MIN_HEAP_SIZE+0x48>)
+ 236:	6098      	str	r0, [r3, #8]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:335
+            SERCOM3_REGS->USART_INT.SERCOM_INTENSET = (uint8_t)SERCOM_USART_INT_INTFLAG_DRE_Msk;
+ 238:	4b04      	ldr	r3, [pc, #16]	@ (24c <__MIN_HEAP_SIZE+0x4c>)
+ 23a:	2201      	movs	r2, #1
+ 23c:	759a      	strb	r2, [r3, #22]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:337
+            writeStatus = true;
+ 23e:	2001      	movs	r0, #1
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:342
+}
+ 240:	bd70      	pop	{r4, r5, r6, pc}
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:305
+    bool writeStatus      = false;
+ 242:	2000      	movs	r0, #0
+ 244:	e7fc      	b.n	240 <__MIN_HEAP_SIZE+0x40>
+ 246:	46c0      	nop			@ (mov r8, r8)
+ 248:	20000050 	.word	0x20000050
+ 24c:	42001400 	.word	0x42001400
+
+Disassembly of section .text.SERCOM3_USART_ISR_ERR_Handler%10:
+
+00000250 <SERCOM3_USART_ISR_ERR_Handler>:
+SERCOM3_USART_ISR_ERR_Handler():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:378
+{
+ 250:	b510      	push	{r4, lr}
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:381
+    errorStatus = (USART_ERROR) (SERCOM3_REGS->USART_INT.SERCOM_STATUS & (uint16_t)(SERCOM_USART_INT_STATUS_PERR_Msk | SERCOM_USART_INT_STATUS_FERR_Msk | SERCOM_USART_INT_STATUS_BUFOVF_Msk));
+ 252:	4b15      	ldr	r3, [pc, #84]	@ (2a8 <SERCOM3_USART_ISR_ERR_Handler+0x58>)
+ 254:	8b5a      	ldrh	r2, [r3, #26]
+ 256:	2307      	movs	r3, #7
+ 258:	0011      	movs	r1, r2
+ 25a:	4019      	ands	r1, r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:383
+    if(errorStatus != USART_ERROR_NONE)
+ 25c:	421a      	tst	r2, r3
+ 25e:	d100      	bne.n	262 <SERCOM3_USART_ISR_ERR_Handler+0x12>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:404
+}
+ 260:	bd10      	pop	{r4, pc}
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:386
+        sercom3USARTObj.errorStatus = errorStatus;
+ 262:	4b12      	ldr	r3, [pc, #72]	@ (2ac <SERCOM3_USART_ISR_ERR_Handler+0x5c>)
+ 264:	85d9      	strh	r1, [r3, #46]	@ 0x2e
+SERCOM3_USART_ErrorClear():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:72
+    USART_ERROR errorStatus = (USART_ERROR) (SERCOM3_REGS->USART_INT.SERCOM_STATUS & (uint16_t)(SERCOM_USART_INT_STATUS_PERR_Msk | SERCOM_USART_INT_STATUS_FERR_Msk | SERCOM_USART_INT_STATUS_BUFOVF_Msk ));
+ 266:	4b10      	ldr	r3, [pc, #64]	@ (2a8 <SERCOM3_USART_ISR_ERR_Handler+0x58>)
+ 268:	8b5b      	ldrh	r3, [r3, #26]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:74
+    if(errorStatus != USART_ERROR_NONE)
+ 26a:	075b      	lsls	r3, r3, #29
+ 26c:	d00d      	beq.n	28a <SERCOM3_USART_ISR_ERR_Handler+0x3a>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:77
+        SERCOM3_REGS->USART_INT.SERCOM_INTFLAG = (uint8_t)SERCOM_USART_INT_INTFLAG_ERROR_Msk;
+ 26e:	4b0e      	ldr	r3, [pc, #56]	@ (2a8 <SERCOM3_USART_ISR_ERR_Handler+0x58>)
+ 270:	2280      	movs	r2, #128	@ 0x80
+ 272:	761a      	strb	r2, [r3, #24]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:79
+        SERCOM3_REGS->USART_INT.SERCOM_STATUS = (uint16_t)(SERCOM_USART_INT_STATUS_PERR_Msk | SERCOM_USART_INT_STATUS_FERR_Msk | SERCOM_USART_INT_STATUS_BUFOVF_Msk);
+ 274:	3a79      	subs	r2, #121	@ 0x79
+ 276:	835a      	strh	r2, [r3, #26]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:82
+        while((SERCOM3_REGS->USART_INT.SERCOM_INTFLAG & (uint8_t)SERCOM_USART_INT_INTFLAG_RXC_Msk) == (uint8_t)SERCOM_USART_INT_INTFLAG_RXC_Msk)
+ 278:	7e1b      	ldrb	r3, [r3, #24]
+ 27a:	075b      	lsls	r3, r3, #29
+ 27c:	d505      	bpl.n	28a <SERCOM3_USART_ISR_ERR_Handler+0x3a>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:84
+            u8dummyData = (uint8_t)SERCOM3_REGS->USART_INT.SERCOM_DATA;
+ 27e:	4b0a      	ldr	r3, [pc, #40]	@ (2a8 <SERCOM3_USART_ISR_ERR_Handler+0x58>)
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:82
+        while((SERCOM3_REGS->USART_INT.SERCOM_INTFLAG & (uint8_t)SERCOM_USART_INT_INTFLAG_RXC_Msk) == (uint8_t)SERCOM_USART_INT_INTFLAG_RXC_Msk)
+ 280:	2104      	movs	r1, #4
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:84
+            u8dummyData = (uint8_t)SERCOM3_REGS->USART_INT.SERCOM_DATA;
+ 282:	8d1a      	ldrh	r2, [r3, #40]	@ 0x28
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:82
+        while((SERCOM3_REGS->USART_INT.SERCOM_INTFLAG & (uint8_t)SERCOM_USART_INT_INTFLAG_RXC_Msk) == (uint8_t)SERCOM_USART_INT_INTFLAG_RXC_Msk)
+ 284:	7e1a      	ldrb	r2, [r3, #24]
+ 286:	420a      	tst	r2, r1
+ 288:	d1fb      	bne.n	282 <SERCOM3_USART_ISR_ERR_Handler+0x32>
+SERCOM3_USART_ISR_ERR_Handler():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:392
+        SERCOM3_REGS->USART_INT.SERCOM_INTENCLR = (uint8_t)(SERCOM_USART_INT_INTENCLR_ERROR_Msk | SERCOM_USART_INT_INTENCLR_RXC_Msk);
+ 28a:	4b07      	ldr	r3, [pc, #28]	@ (2a8 <SERCOM3_USART_ISR_ERR_Handler+0x58>)
+ 28c:	2284      	movs	r2, #132	@ 0x84
+ 28e:	751a      	strb	r2, [r3, #20]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:395
+        sercom3USARTObj.rxBusyStatus = false;
+ 290:	4b06      	ldr	r3, [pc, #24]	@ (2ac <SERCOM3_USART_ISR_ERR_Handler+0x5c>)
+ 292:	3a58      	subs	r2, #88	@ 0x58
+ 294:	2100      	movs	r1, #0
+ 296:	5499      	strb	r1, [r3, r2]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:397
+        if(sercom3USARTObj.rxCallback != NULL)
+ 298:	6a5b      	ldr	r3, [r3, #36]	@ 0x24
+ 29a:	2b00      	cmp	r3, #0
+ 29c:	d0e0      	beq.n	260 <SERCOM3_USART_ISR_ERR_Handler+0x10>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:399
+            uintptr_t rxContext = sercom3USARTObj.rxContext;
+ 29e:	4b03      	ldr	r3, [pc, #12]	@ (2ac <SERCOM3_USART_ISR_ERR_Handler+0x5c>)
+ 2a0:	6a98      	ldr	r0, [r3, #40]	@ 0x28
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:401
+            sercom3USARTObj.rxCallback(rxContext);
+ 2a2:	6a5b      	ldr	r3, [r3, #36]	@ 0x24
+ 2a4:	4798      	blx	r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:404
+}
+ 2a6:	e7db      	b.n	260 <SERCOM3_USART_ISR_ERR_Handler+0x10>
+ 2a8:	42001400 	.word	0x42001400
+ 2ac:	20000050 	.word	0x20000050
+
+Disassembly of section .text.__libc_start_init%12:
+
+00000310 <__libc_init_array>:
+__init_libc():
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:21
+ 310:	2300      	movs	r3, #0
+ 312:	4a0e      	ldr	r2, [pc, #56]	@ (34c <__libc_init_array+0x3c>)
+__libc_start_init():
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:31
+ 314:	b510      	push	{r4, lr}
+__init_libc():
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:21
+ 316:	6013      	str	r3, [r2, #0]
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:22
+ 318:	4a0d      	ldr	r2, [pc, #52]	@ (350 <__libc_init_array+0x40>)
+ 31a:	6013      	str	r3, [r2, #0]
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:23
+ 31c:	4a0d      	ldr	r2, [pc, #52]	@ (354 <__libc_init_array+0x44>)
+ 31e:	6013      	str	r3, [r2, #0]
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:24
+ 320:	4a0d      	ldr	r2, [pc, #52]	@ (358 <__libc_init_array+0x48>)
+ 322:	6013      	str	r3, [r2, #0]
+ 324:	4a0d      	ldr	r2, [pc, #52]	@ (35c <__libc_init_array+0x4c>)
+ 326:	6013      	str	r3, [r2, #0]
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:25
+ 328:	4a0d      	ldr	r2, [pc, #52]	@ (360 <__libc_init_array+0x50>)
+ 32a:	6253      	str	r3, [r2, #36]	@ 0x24
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:26
+ 32c:	6113      	str	r3, [r2, #16]
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:27
+ 32e:	3301      	adds	r3, #1
+ 330:	6093      	str	r3, [r2, #8]
+__libc_start_init():
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:33
+ 332:	f000 f932 	bl	59a <__init_host>
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:34
+ 336:	f000 f930 	bl	59a <__init_host>
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:35
+ 33a:	4c0a      	ldr	r4, [pc, #40]	@ (364 <__libc_init_array+0x54>)
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:36 (discriminator 1)
+ 33c:	4b0a      	ldr	r3, [pc, #40]	@ (368 <__libc_init_array+0x58>)
+ 33e:	429c      	cmp	r4, r3
+ 340:	d300      	bcc.n	344 <__libc_init_array+0x34>
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:38
+ 342:	bd10      	pop	{r4, pc}
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:37
+ 344:	cc08      	ldmia	r4!, {r3}
+ 346:	4798      	blx	r3
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:36 (discriminator 2)
+ 348:	e7f8      	b.n	33c <__libc_init_array+0x2c>
+ 34a:	46c0      	nop			@ (mov r8, r8)
+ 34c:	200000a0 	.word	0x200000a0
+ 350:	2000000c 	.word	0x2000000c
+ 354:	20000008 	.word	0x20000008
+ 358:	20000000 	.word	0x20000000
+ 35c:	20000004 	.word	0x20000004
+ 360:	20000010 	.word	0x20000010
+ 364:	000000bc 	.word	0x000000bc
+ 368:	000000c0 	.word	0x000000c0
+
+Disassembly of section .text.SERCOM3_USART_Initialize%13:
+
+0000036c <SERCOM3_USART_Initialize>:
+SERCOM3_USART_Initialize():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:103
+    SERCOM3_REGS->USART_INT.SERCOM_CTRLA = SERCOM_USART_INT_CTRLA_MODE_USART_INT_CLK | SERCOM_USART_INT_CTRLA_RXPO(0x0UL) | SERCOM_USART_INT_CTRLA_TXPO(0x0UL) | SERCOM_USART_INT_CTRLA_DORD_Msk | SERCOM_USART_INT_CTRLA_IBON_Msk | SERCOM_USART_INT_CTRLA_FORM(0x0UL) | SERCOM_USART_INT_CTRLA_SAMPR(0UL) ;
+ 36c:	4b11      	ldr	r3, [pc, #68]	@ (3b4 <SERCOM3_USART_Initialize+0x48>)
+ 36e:	4a12      	ldr	r2, [pc, #72]	@ (3b8 <SERCOM3_USART_Initialize+0x4c>)
+ 370:	601a      	str	r2, [r3, #0]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:106
+    SERCOM3_REGS->USART_INT.SERCOM_BAUD = (uint16_t)SERCOM_USART_INT_BAUD_BAUD(SERCOM3_USART_INT_BAUD_VALUE);
+ 372:	22d2      	movs	r2, #210	@ 0xd2
+ 374:	4252      	negs	r2, r2
+ 376:	819a      	strh	r2, [r3, #12]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:115
+    SERCOM3_REGS->USART_INT.SERCOM_CTRLB = SERCOM_USART_INT_CTRLB_CHSIZE_8_BIT | SERCOM_USART_INT_CTRLB_SBMODE_1_BIT | SERCOM_USART_INT_CTRLB_TXEN_Msk;
+ 378:	2280      	movs	r2, #128	@ 0x80
+ 37a:	0252      	lsls	r2, r2, #9
+ 37c:	605a      	str	r2, [r3, #4]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:118 (discriminator 1)
+    while((SERCOM3_REGS->USART_INT.SERCOM_SYNCBUSY) != 0U)
+ 37e:	001a      	movs	r2, r3
+ 380:	69d3      	ldr	r3, [r2, #28]
+ 382:	2b00      	cmp	r3, #0
+ 384:	d1fc      	bne.n	380 <SERCOM3_USART_Initialize+0x14>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:125
+    SERCOM3_REGS->USART_INT.SERCOM_CTRLA |= SERCOM_USART_INT_CTRLA_ENABLE_Msk;
+ 386:	4a0b      	ldr	r2, [pc, #44]	@ (3b4 <SERCOM3_USART_Initialize+0x48>)
+ 388:	6813      	ldr	r3, [r2, #0]
+ 38a:	2102      	movs	r1, #2
+ 38c:	430b      	orrs	r3, r1
+ 38e:	6013      	str	r3, [r2, #0]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:128 (discriminator 1)
+    while((SERCOM3_REGS->USART_INT.SERCOM_SYNCBUSY) != 0U)
+ 390:	69d3      	ldr	r3, [r2, #28]
+ 392:	2b00      	cmp	r3, #0
+ 394:	d1fc      	bne.n	390 <SERCOM3_USART_Initialize+0x24>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:134
+    sercom3USARTObj.rxBuffer = NULL;
+ 396:	4b09      	ldr	r3, [pc, #36]	@ (3bc <SERCOM3_USART_Initialize+0x50>)
+ 398:	2200      	movs	r2, #0
+ 39a:	619a      	str	r2, [r3, #24]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:135
+    sercom3USARTObj.rxSize = 0;
+ 39c:	61da      	str	r2, [r3, #28]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:136
+    sercom3USARTObj.rxProcessedSize = 0;
+ 39e:	621a      	str	r2, [r3, #32]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:137
+    sercom3USARTObj.rxBusyStatus = false;
+ 3a0:	212c      	movs	r1, #44	@ 0x2c
+ 3a2:	545a      	strb	r2, [r3, r1]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:138
+    sercom3USARTObj.rxCallback = NULL;
+ 3a4:	625a      	str	r2, [r3, #36]	@ 0x24
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:139
+    sercom3USARTObj.txBuffer = NULL;
+ 3a6:	601a      	str	r2, [r3, #0]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:140
+    sercom3USARTObj.txSize = 0;
+ 3a8:	605a      	str	r2, [r3, #4]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:141
+    sercom3USARTObj.txProcessedSize = 0;
+ 3aa:	609a      	str	r2, [r3, #8]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:142
+    sercom3USARTObj.txBusyStatus = false;
+ 3ac:	751a      	strb	r2, [r3, #20]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:143
+    sercom3USARTObj.txCallback = NULL;
+ 3ae:	60da      	str	r2, [r3, #12]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:144
+    sercom3USARTObj.errorStatus = USART_ERROR_NONE;
+ 3b0:	85da      	strh	r2, [r3, #46]	@ 0x2e
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:145
+}
+ 3b2:	4770      	bx	lr
+ 3b4:	42001400 	.word	0x42001400
+ 3b8:	40000104 	.word	0x40000104
+ 3bc:	20000050 	.word	0x20000050
+
+Disassembly of section .text%14:
+
+000003c0 <__do_global_dtors_aux>:
+__do_global_dtors_aux():
+ 3c0:	b510      	push	{r4, lr}
+ 3c2:	4c06      	ldr	r4, [pc, #24]	@ (3dc <__do_global_dtors_aux+0x1c>)
+ 3c4:	7823      	ldrb	r3, [r4, #0]
+ 3c6:	2b00      	cmp	r3, #0
+ 3c8:	d107      	bne.n	3da <__do_global_dtors_aux+0x1a>
+ 3ca:	4b05      	ldr	r3, [pc, #20]	@ (3e0 <__do_global_dtors_aux+0x20>)
+ 3cc:	2b00      	cmp	r3, #0
+ 3ce:	d002      	beq.n	3d6 <__do_global_dtors_aux+0x16>
+ 3d0:	4804      	ldr	r0, [pc, #16]	@ (3e4 <__do_global_dtors_aux+0x24>)
+ 3d2:	e000      	b.n	3d6 <__do_global_dtors_aux+0x16>
+ 3d4:	bf00      	nop
+ 3d6:	2301      	movs	r3, #1
+ 3d8:	7023      	strb	r3, [r4, #0]
+ 3da:	bd10      	pop	{r4, pc}
+ 3dc:	20000080 	.word	0x20000080
+	...
+
+000003e8 <frame_dummy>:
+frame_dummy():
+ 3e8:	4b04      	ldr	r3, [pc, #16]	@ (3fc <frame_dummy+0x14>)
+ 3ea:	b510      	push	{r4, lr}
+ 3ec:	2b00      	cmp	r3, #0
+ 3ee:	d003      	beq.n	3f8 <frame_dummy+0x10>
+ 3f0:	4903      	ldr	r1, [pc, #12]	@ (400 <frame_dummy+0x18>)
+ 3f2:	4804      	ldr	r0, [pc, #16]	@ (404 <frame_dummy+0x1c>)
+ 3f4:	e000      	b.n	3f8 <frame_dummy+0x10>
+ 3f6:	bf00      	nop
+ 3f8:	bd10      	pop	{r4, pc}
+ 3fa:	46c0      	nop			@ (mov r8, r8)
+ 3fc:	00000000 	.word	0x00000000
+ 400:	20000084 	.word	0x20000084
+ 404:	00000000 	.word	0x00000000
+
+Disassembly of section .text.Reset_Handler%15:
+
+00000408 <Reset_Handler>:
+Reset_Handler():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:92
+/**
+ * \brief This is the code that gets called on processor reset.
+ * To initialize the device, and call the main() routine.
+ */
+void __attribute__((optimize("-O1"), section(".text.Reset_Handler"), long_call, noreturn)) Reset_Handler(void)
+{
+ 408:	b510      	push	{r4, lr}
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:109
+#endif
+    __asm__ volatile ("add r7, sp, #0" : : : "r7");
+#endif
+
+    /* Call the optional application-provided _on_reset() function. */
+    _on_reset();
+ 40a:	4b0a      	ldr	r3, [pc, #40]	@ (434 <Reset_Handler+0x2c>)
+ 40c:	4798      	blx	r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:112
+
+    /* Reserved for use by MPLAB XC32. */
+    __xc32_on_reset();
+ 40e:	4b0a      	ldr	r3, [pc, #40]	@ (438 <Reset_Handler+0x30>)
+ 410:	4798      	blx	r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:116
+
+    /* Initialize data after TCM is enabled.
+     * Data initialization from the XC32 .dinit template */
+    __pic32c_data_initialization();
+ 412:	f000 f83d 	bl	490 <__pic32c_data_initialization>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:122
+
+
+#  ifdef SCB_VTOR_TBLOFF_Msk
+    /*  Set the vector-table base address in FLASH */
+    pSrc = (uint32_t *) & __svectors;
+    SCB->VTOR = ((uint32_t) pSrc & SCB_VTOR_TBLOFF_Msk);
+ 416:	4b09      	ldr	r3, [pc, #36]	@ (43c <Reset_Handler+0x34>)
+ 418:	22ff      	movs	r2, #255	@ 0xff
+ 41a:	4393      	bics	r3, r2
+ 41c:	4a08      	ldr	r2, [pc, #32]	@ (440 <Reset_Handler+0x38>)
+ 41e:	6093      	str	r3, [r2, #8]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:126
+#  endif /* SCB_VTOR_TBLOFF_Msk */
+
+    /* Initialize the C library */
+    __libc_init_array();
+ 420:	4b08      	ldr	r3, [pc, #32]	@ (444 <Reset_Handler+0x3c>)
+ 422:	4798      	blx	r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:129
+
+    /* Call the optional application-provided _on_bootstrap() function. */
+    _on_bootstrap();
+ 424:	4b08      	ldr	r3, [pc, #32]	@ (448 <Reset_Handler+0x40>)
+ 426:	4798      	blx	r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:132
+
+    /* Reserved for use by MPLAB XC32. */
+    __xc32_on_bootstrap();
+ 428:	4b08      	ldr	r3, [pc, #32]	@ (44c <Reset_Handler+0x44>)
+ 42a:	4798      	blx	r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:135
+
+    /* Branch to application's main function */
+    (void)main();
+ 42c:	f000 f880 	bl	530 <main>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:141
+
+#if (defined(__DEBUG) || defined(__DEBUG_D)) && defined(__XC32)
+    __builtin_software_breakpoint();
+#endif
+
+    while (true)
+ 430:	e7fe      	b.n	430 <Reset_Handler+0x28>
+ 432:	46c0      	nop			@ (mov r8, r8)
+ 434:	00000597 	.word	0x00000597
+ 438:	00000597 	.word	0x00000597
+ 43c:	00000000 	.word	0x00000000
+ 440:	e000ed00 	.word	0xe000ed00
+ 444:	00000311 	.word	0x00000311
+ 448:	00000597 	.word	0x00000597
+ 44c:	00000597 	.word	0x00000597
+
+Disassembly of section .text.SERCOM3_USART_InterruptHandler%16:
+
+00000450 <SERCOM3_USART_InterruptHandler>:
+SERCOM3_USART_InterruptHandler():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:455
+
+void __attribute__((used)) SERCOM3_USART_InterruptHandler( void )
+{
+ 450:	b510      	push	{r4, lr}
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:457
+    bool testCondition;
+    if(SERCOM3_REGS->USART_INT.SERCOM_INTENSET != 0U)
+ 452:	4b0e      	ldr	r3, [pc, #56]	@ (48c <SERCOM3_USART_InterruptHandler+0x3c>)
+ 454:	7d9b      	ldrb	r3, [r3, #22]
+ 456:	2b00      	cmp	r3, #0
+ 458:	d00e      	beq.n	478 <SERCOM3_USART_InterruptHandler+0x28>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:460
+    {
+        /* Checks for error flag */
+        testCondition = ((SERCOM3_REGS->USART_INT.SERCOM_INTFLAG & SERCOM_USART_INT_INTFLAG_ERROR_Msk) == SERCOM_USART_INT_INTFLAG_ERROR_Msk);
+ 45a:	4a0c      	ldr	r2, [pc, #48]	@ (48c <SERCOM3_USART_InterruptHandler+0x3c>)
+ 45c:	7e13      	ldrb	r3, [r2, #24]
+ 45e:	b2db      	uxtb	r3, r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:461
+        testCondition = ((SERCOM3_REGS->USART_INT.SERCOM_INTENSET & SERCOM_USART_INT_INTENSET_ERROR_Msk) == SERCOM_USART_INT_INTENSET_ERROR_Msk) && testCondition;
+ 460:	7d92      	ldrb	r2, [r2, #22]
+ 462:	b252      	sxtb	r2, r2
+ 464:	2a00      	cmp	r2, #0
+ 466:	db08      	blt.n	47a <SERCOM3_USART_InterruptHandler+0x2a>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:467
+        if(testCondition)
+        {
+            SERCOM3_USART_ISR_ERR_Handler();
+        }
+
+        testCondition = ((SERCOM3_REGS->USART_INT.SERCOM_INTFLAG & SERCOM_USART_INT_INTFLAG_DRE_Msk) == SERCOM_USART_INT_INTFLAG_DRE_Msk);
+ 468:	4a08      	ldr	r2, [pc, #32]	@ (48c <SERCOM3_USART_InterruptHandler+0x3c>)
+ 46a:	7e13      	ldrb	r3, [r2, #24]
+ 46c:	b2db      	uxtb	r3, r3
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:468
+        testCondition = ((SERCOM3_REGS->USART_INT.SERCOM_INTENSET & SERCOM_USART_INT_INTENSET_DRE_Msk) == SERCOM_USART_INT_INTENSET_DRE_Msk) && testCondition;
+ 46e:	7d92      	ldrb	r2, [r2, #22]
+ 470:	07d2      	lsls	r2, r2, #31
+ 472:	d501      	bpl.n	478 <SERCOM3_USART_InterruptHandler+0x28>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:468 (discriminator 1)
+ 474:	07db      	lsls	r3, r3, #31
+ 476:	d406      	bmi.n	486 <SERCOM3_USART_InterruptHandler+0x36>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:476
+        {
+            SERCOM3_USART_ISR_TX_Handler();
+        }
+
+    }
+}
+ 478:	bd10      	pop	{r4, pc}
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:461 (discriminator 1)
+        testCondition = ((SERCOM3_REGS->USART_INT.SERCOM_INTENSET & SERCOM_USART_INT_INTENSET_ERROR_Msk) == SERCOM_USART_INT_INTENSET_ERROR_Msk) && testCondition;
+ 47a:	b25b      	sxtb	r3, r3
+ 47c:	2b00      	cmp	r3, #0
+ 47e:	daf3      	bge.n	468 <SERCOM3_USART_InterruptHandler+0x18>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:464
+            SERCOM3_USART_ISR_ERR_Handler();
+ 480:	f7ff fee6 	bl	250 <SERCOM3_USART_ISR_ERR_Handler>
+ 484:	e7f0      	b.n	468 <SERCOM3_USART_InterruptHandler+0x18>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:472
+            SERCOM3_USART_ISR_TX_Handler();
+ 486:	f7ff fe69 	bl	15c <SERCOM3_USART_ISR_TX_Handler>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/sercom/usart/plib_sercom3_usart.c:476
+}
+ 48a:	e7f5      	b.n	478 <SERCOM3_USART_InterruptHandler+0x28>
+ 48c:	42001400 	.word	0x42001400
+
+Disassembly of section .text.__pic32c_data_initialization%17:
+
+00000490 <__pic32c_data_initialization>:
+__pic32c_data_initialization():
+/pic32c-libs/libpic32c/stubs/data_init.c:54
+ 490:	b510      	push	{r4, lr}
+/pic32c-libs/libpic32c/stubs/data_init.c:69
+ 492:	480b      	ldr	r0, [pc, #44]	@ (4c0 <__pic32c_data_initialization+0x30>)
+/pic32c-libs/libpic32c/stubs/data_init.c:72
+ 494:	6801      	ldr	r1, [r0, #0]
+ 496:	2900      	cmp	r1, #0
+ 498:	d105      	bne.n	4a6 <__pic32c_data_initialization+0x16>
+/pic32c-libs/libpic32c/stubs/data_init.c:72 (discriminator 1)
+ 49a:	6843      	ldr	r3, [r0, #4]
+ 49c:	2b00      	cmp	r3, #0
+ 49e:	d102      	bne.n	4a6 <__pic32c_data_initialization+0x16>
+/pic32c-libs/libpic32c/stubs/data_init.c:89
+ 4a0:	f000 f87a 	bl	598 <xc32_init_tls>
+/pic32c-libs/libpic32c/stubs/data_init.c:90
+ 4a4:	bd10      	pop	{r4, pc}
+/pic32c-libs/libpic32c/stubs/data_init.c:83
+ 4a6:	0004      	movs	r4, r0
+/pic32c-libs/libpic32c/stubs/data_init.c:85
+ 4a8:	6883      	ldr	r3, [r0, #8]
+ 4aa:	4a06      	ldr	r2, [pc, #24]	@ (4c4 <__pic32c_data_initialization+0x34>)
+ 4ac:	b29b      	uxth	r3, r3
+/pic32c-libs/libpic32c/stubs/data_init.c:83
+ 4ae:	340c      	adds	r4, #12
+/pic32c-libs/libpic32c/stubs/data_init.c:85
+ 4b0:	009b      	lsls	r3, r3, #2
+ 4b2:	589b      	ldr	r3, [r3, r2]
+ 4b4:	6842      	ldr	r2, [r0, #4]
+ 4b6:	0020      	movs	r0, r4
+ 4b8:	4798      	blx	r3
+/pic32c-libs/libpic32c/stubs/data_init.c:85 (discriminator 1)
+ 4ba:	0080      	lsls	r0, r0, #2
+ 4bc:	1820      	adds	r0, r4, r0
+ 4be:	e7e9      	b.n	494 <__pic32c_data_initialization+0x4>
+ 4c0:	000002b0 	.word	0x000002b0
+ 4c4:	0000055c 	.word	0x0000055c
+
+Disassembly of section .text.SYS_Initialize%18:
+
+000004c8 <SYS_Initialize>:
+SYS_Initialize():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/initialization.c:129
+
+  Remarks:
+ */
+
+void SYS_Initialize ( void* data )
+{
+ 4c8:	b510      	push	{r4, lr}
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/initialization.c:134
+
+    /* MISRAC 2023 deviation block start */
+    /* MISRA C-2023 Rule 2.2 deviated in this file.  Deviation record ID -  H3_MISRAC_2023_R_2_2_DR_1 */
+
+    NVMCTRL_REGS->NVMCTRL_CTRLB = NVMCTRL_CTRLB_RWS(3UL);
+ 4ca:	4b07      	ldr	r3, [pc, #28]	@ (4e8 <SYS_Initialize+0x20>)
+ 4cc:	2206      	movs	r2, #6
+ 4ce:	605a      	str	r2, [r3, #4]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/initialization.c:137
+
+  
+    PORT_Initialize();
+ 4d0:	f000 f83a 	bl	548 <PORT_Initialize>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/initialization.c:139
+
+    CLOCK_Initialize();
+ 4d4:	f7ff fdfc 	bl	d0 <CLOCK_Initialize>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/initialization.c:144
+
+
+
+
+    SERCOM3_USART_Initialize();
+ 4d8:	f7ff ff48 	bl	36c <SERCOM3_USART_Initialize>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/initialization.c:146
+
+    NVMCTRL_Initialize( );
+ 4dc:	f000 f852 	bl	584 <NVMCTRL_Initialize>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/initialization.c:150
+
+
+
+    NVIC_Initialize();
+ 4e0:	f000 f804 	bl	4ec <NVIC_Initialize>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/initialization.c:154
+
+
+    /* MISRAC 2023 deviation block end */
+}
+ 4e4:	bd10      	pop	{r4, pc}
+ 4e6:	46c0      	nop			@ (mov r8, r8)
+ 4e8:	41004000 	.word	0x41004000
+
+Disassembly of section .text.NVIC_Initialize%19:
+
+000004ec <NVIC_Initialize>:
+__DMB():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/packs/CMSIS/CMSIS/Core/Include/cmsis_gcc.h:282
+  \details Ensures the apparent order of the explicit memory operations before
+           and after the instruction, without ensuring their completion.
+ */
+__STATIC_FORCEINLINE void __DMB(void)
+{
+  __ASM volatile ("dmb 0xF":::"memory");
+ 4ec:	f3bf 8f5f 	dmb	sy
+__enable_irq():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/packs/CMSIS/CMSIS/Core/Include/cmsis_gcc.h:951
+  \details Enables IRQ interrupts by clearing special-purpose register PRIMASK.
+           Can only be executed in Privileged modes.
+ */
+__STATIC_FORCEINLINE void __enable_irq(void)
+{
+  __ASM volatile ("cpsie i" : : : "memory");
+ 4f0:	b662      	cpsie	i
+__NVIC_SetPriority():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/packs/CMSIS/CMSIS/Core/Include/core_cm0plus.h:854
+ */
+__STATIC_INLINE void __NVIC_SetPriority(IRQn_Type IRQn, uint32_t priority)
+{
+  if ((int32_t)(IRQn) >= 0)
+  {
+    NVIC->IP[_IP_IDX(IRQn)]  = ((uint32_t)(NVIC->IP[_IP_IDX(IRQn)]  & ~(0xFFUL << _BIT_SHIFT(IRQn))) |
+ 4f2:	4a06      	ldr	r2, [pc, #24]	@ (50c <NVIC_Initialize+0x20>)
+ 4f4:	21c3      	movs	r1, #195	@ 0xc3
+ 4f6:	0089      	lsls	r1, r1, #2
+ 4f8:	5853      	ldr	r3, [r2, r1]
+ 4fa:	20ff      	movs	r0, #255	@ 0xff
+ 4fc:	4383      	bics	r3, r0
+ 4fe:	383f      	subs	r0, #63	@ 0x3f
+ 500:	4303      	orrs	r3, r0
+ 502:	5053      	str	r3, [r2, r1]
+__NVIC_EnableIRQ():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/packs/CMSIS/CMSIS/Core/Include/core_cm0plus.h:746
+    NVIC->ISER[0U] = (uint32_t)(1UL << (((uint32_t)IRQn) & 0x1FUL));
+ 504:	2380      	movs	r3, #128	@ 0x80
+ 506:	015b      	lsls	r3, r3, #5
+ 508:	6013      	str	r3, [r2, #0]
+NVIC_Initialize():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/nvic/plib_nvic.c:66
+    NVIC_EnableIRQ(SERCOM3_IRQn);
+
+
+
+
+}
+ 50a:	4770      	bx	lr
+ 50c:	e000e100 	.word	0xe000e100
+
+Disassembly of section .text.__dinit_copy%20:
+
+00000510 <__dinit_copy>:
+__dinit_copy():
+/pic32c-libs/libpic32c/stubs/pic32_data_init_copy.c:20
+ 510:	2300      	movs	r3, #0
+/pic32c-libs/libpic32c/stubs/pic32_data_init_copy.c:12
+ 512:	b510      	push	{r4, lr}
+/pic32c-libs/libpic32c/stubs/pic32_data_init_copy.c:20 (discriminator 1)
+ 514:	4293      	cmp	r3, r2
+ 516:	d106      	bne.n	526 <__dinit_copy+0x16>
+/pic32c-libs/libpic32c/stubs/pic32_data_init_copy.c:23
+ 518:	2003      	movs	r0, #3
+ 51a:	4018      	ands	r0, r3
+ 51c:	1e42      	subs	r2, r0, #1
+ 51e:	4190      	sbcs	r0, r2
+ 520:	089b      	lsrs	r3, r3, #2
+/pic32c-libs/libpic32c/stubs/pic32_data_init_copy.c:23 (discriminator 4)
+ 522:	18c0      	adds	r0, r0, r3
+/pic32c-libs/libpic32c/stubs/pic32_data_init_copy.c:24
+ 524:	bd10      	pop	{r4, pc}
+/pic32c-libs/libpic32c/stubs/pic32_data_init_copy.c:21
+ 526:	5cc4      	ldrb	r4, [r0, r3]
+ 528:	54cc      	strb	r4, [r1, r3]
+/pic32c-libs/libpic32c/stubs/pic32_data_init_copy.c:20 (discriminator 3)
+ 52a:	3301      	adds	r3, #1
+ 52c:	e7f2      	b.n	514 <__dinit_copy+0x4>
+
+Disassembly of section .text.main%21:
+
+00000530 <main>:
+main():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/main.c:39
+// Section: Main Entry Point
+// *****************************************************************************
+// *****************************************************************************
+
+int main ( void )
+{
+ 530:	b510      	push	{r4, lr}
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/main.c:41
+    /* Initialize all modules */
+    SYS_Initialize ( NULL );
+ 532:	2000      	movs	r0, #0
+ 534:	f7ff ffc8 	bl	4c8 <SYS_Initialize>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/main.c:43
+
+    SERCOM3_USART_Write( &buffer[0], sizeof(buffer) );
+ 538:	4802      	ldr	r0, [pc, #8]	@ (544 <main+0x14>)
+ 53a:	210f      	movs	r1, #15
+ 53c:	f7ff fe4e 	bl	1dc <SERCOM3_USART_Write>
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/main.c:45
+
+    while ( true )
+ 540:	e7fe      	b.n	540 <main+0x10>
+ 542:	46c0      	nop			@ (mov r8, r8)
+ 544:	200000a4 	.word	0x200000a4
+
+Disassembly of section .text.PORT_Initialize%22:
+
+00000548 <PORT_Initialize>:
+PORT_Initialize():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/port/plib_port.c:74
+*/
+
+void PORT_Initialize(void)
+{
+   /************************** GROUP 0 Initialization *************************/
+   PORT_REGS->GROUP[0].PORT_PINCFG[22] = 0x1U;
+ 548:	4b03      	ldr	r3, [pc, #12]	@ (558 <PORT_Initialize+0x10>)
+ 54a:	2256      	movs	r2, #86	@ 0x56
+ 54c:	2101      	movs	r1, #1
+ 54e:	5499      	strb	r1, [r3, r2]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/port/plib_port.c:76
+
+   PORT_REGS->GROUP[0].PORT_PMUX[11] = 0x2U;
+ 550:	3a1b      	subs	r2, #27
+ 552:	3101      	adds	r1, #1
+ 554:	5499      	strb	r1, [r3, r2]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/port/plib_port.c:82
+
+   /************************** GROUP 1 Initialization *************************/
+
+
+
+}
+ 556:	4770      	bx	lr
+ 558:	41004400 	.word	0x41004400
+
+Disassembly of section .text.__dinit_clear%24:
+
+00000570 <__dinit_clear>:
+__dinit_clear():
+/pic32c-libs/libpic32c/stubs/pic32_data_init_clear.c:15
+ 570:	188a      	adds	r2, r1, r2
+/pic32c-libs/libpic32c/stubs/pic32_data_init_clear.c:15 (discriminator 1)
+ 572:	4291      	cmp	r1, r2
+ 574:	d101      	bne.n	57a <__dinit_clear+0xa>
+/pic32c-libs/libpic32c/stubs/pic32_data_init_clear.c:18
+ 576:	2000      	movs	r0, #0
+ 578:	4770      	bx	lr
+/pic32c-libs/libpic32c/stubs/pic32_data_init_clear.c:16
+ 57a:	2300      	movs	r3, #0
+ 57c:	700b      	strb	r3, [r1, #0]
+/pic32c-libs/libpic32c/stubs/pic32_data_init_clear.c:15 (discriminator 3)
+ 57e:	3101      	adds	r1, #1
+ 580:	e7f7      	b.n	572 <__dinit_clear+0x2>
+
+Disassembly of section .text.NVMCTRL_Initialize%25:
+
+00000584 <NVMCTRL_Initialize>:
+NVMCTRL_Initialize():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/nvmctrl/plib_nvmctrl.c:64
+// *****************************************************************************
+
+
+void NVMCTRL_Initialize(void)
+{
+    NVMCTRL_REGS->NVMCTRL_CTRLB = NVMCTRL_CTRLB_READMODE_NO_MISS_PENALTY | NVMCTRL_CTRLB_SLEEPPRM_WAKEONACCESS | NVMCTRL_CTRLB_RWS(1UL) | NVMCTRL_CTRLB_MANW_Msk;
+ 584:	4b01      	ldr	r3, [pc, #4]	@ (58c <NVMCTRL_Initialize+0x8>)
+ 586:	2282      	movs	r2, #130	@ 0x82
+ 588:	605a      	str	r2, [r3, #4]
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/peripheral/nvmctrl/plib_nvmctrl.c:65
+}
+ 58a:	4770      	bx	lr
+ 58c:	41004000 	.word	0x41004000
+
+Disassembly of section .text.__dummy_decompress%26:
+
+00000590 <__dinit_copy_emb>:
+__dummy_decompress():
+/pic32c-libs/libpic32c/stubs/data_init.c:39
+ 590:	2000      	movs	r0, #0
+ 592:	4770      	bx	lr
+
+Disassembly of section .text.NonMaskableInt_Handler%27:
+
+0000052e <NonMaskableInt_Handler>:
+NonMaskableInt_Handler():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/exceptions.c:69
+void __attribute__((noreturn, weak)) NonMaskableInt_Handler(void)
+{
+#if defined(__DEBUG) || defined(__DEBUG_D) && defined(__XC32)
+    __builtin_software_breakpoint();
+#endif
+    while (true)
+ 52e:	e7fe      	b.n	52e <NonMaskableInt_Handler>
+
+Disassembly of section .text.HardFault_Handler%28:
+
+00000582 <HardFault_Handler>:
+HardFault_Handler():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/exceptions.c:79
+void __attribute__((noreturn, weak)) HardFault_Handler(void)
+{
+#if defined(__DEBUG) || defined(__DEBUG_D) && defined(__XC32)
+   __builtin_software_breakpoint();
+#endif
+   while (true)
+ 582:	e7fe      	b.n	582 <HardFault_Handler>
+
+Disassembly of section .text.Dummy_Handler%29:
+
+00000594 <Dummy_Handler>:
+Dummy_Handler():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/interrupts.c:72
+extern void Dummy_Handler(void);
+
+/* Brief default interrupt handler for unused IRQs.*/
+void __attribute__((optimize("-O1"), long_call, noreturn, used))Dummy_Handler(void)
+{
+    while (true)
+ 594:	e7fe      	b.n	594 <Dummy_Handler>
+
+Disassembly of section .text.Dummy_App_Func%30:
+
+00000596 <Dummy_App_Func>:
+Dummy_App_Func():
+C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/config.mcc/src/config/default/startup_xc32.c:85
+}
+ 596:	4770      	bx	lr
+
+Disassembly of section .text.__dummy_init_tls%31:
+
+00000598 <xc32_init_tls>:
+__dummy_init_tls():
+/pic32c-libs/libpic32c/stubs/data_init.c:44
+ 598:	4770      	bx	lr
+
+Disassembly of section .text.__dummy%32:
+
+0000059a <__init_host>:
+__dummy():
+/home/svcjenkins/workspace/XC32/release-XC32_5.00/src/xc32-musl-stdlib/musl/musl-1.1.18/src/env/mchp/__libc_start_main.c:11
+ 59a:	4770      	bx	lr

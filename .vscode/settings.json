@@ -1,0 +1,15 @@
+{
+    "mplab.clangd.compileCommandsDir": "${workspaceFolder}/_build/SAMD21_exploreProTEst/default",
+    "mplab.clangd.arguments": [
+        "--header-insertion=never"
+    ],
+    "mplab.clangd.path": "c:\\Program Files\\Microchip\\xc32\\v5.00\\bin\\xc32-clangd.exe",
+    "cmake.sourceDirectory": "C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/cmake/SAMD21_exploreProTEst/default",
+    "memory-inspector.debugTypes": [
+        "arm-debugger",
+        "embedded-debug",
+        "gdb",
+        "gdbtarget",
+        "mplab-core-da"
+    ]
+}

@@ -1,0 +1,25 @@
+# Build artifacts
+*.o
+*.d
+*.elf
+*.hex
+*.map
+
+# MPLAB X generated build/output directories
+**/*.X/build/
+**/*.X/dist/
+**/*.X/debug/
+**/*.X/.generated_files/
+**/nbproject/private/
+**/nbproject/Makefile-*
+**/nbproject/Package-*
+
+# VS Code machine-specific workspace settings
+.vscode/*.log
+.vscode/.browse.*
+.vscode/ipch/
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db
+*.swp

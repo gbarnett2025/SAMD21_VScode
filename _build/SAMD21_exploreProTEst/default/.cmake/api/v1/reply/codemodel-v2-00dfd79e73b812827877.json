@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-f6f22219c74102c3da70.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "SAMD21_exploreProTEst_default_project",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "SAMD21_exploreProTEst_default_Bin2Hex::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SAMD21_exploreProTEst_default_Bin2Hex-21dcbf47c19710e18c9d.json",
+					"name" : "SAMD21_exploreProTEst_default_Bin2Hex",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SAMD21_exploreProTEst_default_default_XC32_compile::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SAMD21_exploreProTEst_default_default_XC32_compile-141eb2fe90a85345867d.json",
+					"name" : "SAMD21_exploreProTEst_default_default_XC32_compile",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SAMD21_exploreProTEst_default_image_PK0PZC4h::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SAMD21_exploreProTEst_default_image_PK0PZC4h-69f07beffe33343775ca.json",
+					"name" : "SAMD21_exploreProTEst_default_image_PK0PZC4h",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/_build/SAMD21_exploreProTEst/default",
+		"source" : "C:/Users/gbarnett/Documents/2026b/projects/SAMD21_vsCode/testproj/cmake/SAMD21_exploreProTEst/default"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}
