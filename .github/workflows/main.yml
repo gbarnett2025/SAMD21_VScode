@@ -18,16 +18,42 @@ jobs:
         with:
           compiler: xc32
           version: "6.00" # Change to the XC32 version used by your project
-          
-      - name: Build firmware
-        run: cmake -S cmake/SAMD21_exploreProTEst/default 
+
+      - name: Install SAMD21 device pack
+        run: |
+          pack_dir="$RUNNER_TEMP/packs/Microchip/SAMD21_DFP/3.9.287"
+          mkdir -p "$pack_dir"
+          curl -fL \
+            https://packs.download.microchip.com/Microchip.SAMD21_DFP.3.9.287.atpack \
+            -o "$RUNNER_TEMP/samd21.atpack"
+          unzip -q "$RUNNER_TEMP/samd21.atpack" -d "$pack_dir"
+          test -d "$pack_dir/samd21a"
+
+      - name: Configure and build
+        env:
+          XC_BIN: ${{ steps.xc32.outputs.compiler-path }}
+        run: |
+          cmake --preset SAMD21_exploreProTEst_default_conf \
+            -S cmake/SAMD21_exploreProTEst/default \
+            -B "$RUNNER_TEMP/samd21-build" \
+            -DCMAKE_C_COMPILER="$XC_BIN/xc32-gcc" \
+            -DCMAKE_CXX_COMPILER="$XC_BIN/xc32-g++" \
+            -DCMAKE_ASM_COMPILER="$XC_BIN/xc32-gcc" \
+            -DCMAKE_AR="$XC_BIN/xc32-ar" \
+            -DOBJCOPY="$XC_BIN/xc32-objcopy" \
+            -DOBJDUMP="$XC_BIN/xc32-objdump" \
+            -DMP_BIN2HEX="$XC_BIN/xc32-bin2hex" \
+            -DPACK_REPO_PATH="$RUNNER_TEMP/packs"
+          cmake --build "$RUNNER_TEMP/samd21-build"
+          test -f out/SAMD21_exploreProTEst/default.elf
+          test -f out/SAMD21_exploreProTEst/default.hex
+
 
       - name: Upload build output
-        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: samd21-firmware
           path: |
-            /home/runner/work/SAMD21_VScode/SAMD21_VScode/*.hex
-            /home/runner/work/SAMD21_VScode/SAMD21_VScode/*.elf
+            out/SAMD21_exploreProTEst/default.elf
+            out/SAMD21_exploreProTEst/default.hex
           if-no-files-found: error
