@@ -20,7 +20,7 @@ jobs:
           version: "6.00" # Change to the XC32 version used by your project
           
       - name: Build firmware
-        run: cmake -S cmake/SAMD21_exploreProTEst/default 
+        run: cmake --build cmake/SAMD21_exploreProTEst/default 
 
       - name: Upload build output
         if: success()
