@@ -23,5 +23,5 @@
 .DS_Store
 Thumbs.db
 *.swp
-"_build/" 
-"out/" 
+_build/
+out/
