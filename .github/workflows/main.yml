@@ -1,3 +1,4 @@
+name: Build SAMD21 firmware
 on:
   push:
     branches:
@@ -6,12 +7,23 @@ on:
       - 'release*'
       - 'FW-*'
   workflow_dispatch:
+  
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+        PRESET: SAMD21_exploreProTEst_default_conf
+        PROJ_DIR: cmake/SAMD21_exploreProTEst/default
+        OUT_DIR: out/SAMD21_exploreProTEst
+   
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        
+      - name: Install CMake and Ninja
+        run: |
+            sudo apt-get update
+            sudo apt-get install -y cmake ninja-build
 
       - name: Install XC32
         uses: usimd/setup-xc-action@v1
@@ -19,15 +31,32 @@ jobs:
           compiler: xc32
           version: "6.00" # Change to the XC32 version used by your project
           
+          
+      - name: Configure
+        working-directory: ${{ env.PROJ_DIR }}
+        env:
+            PACK_REPO_PATH: ${{ github.workspace }}/packs  # SAMD21 DFP and CMSIS folder (see question 2)
+        run: |
+            XC32_BIN="$(dirname "$(command -v xc32-gcc)")"
+            cmake --preset "$PRESET" \
+            -DCMAKE_C_COMPILER="$XC32_BIN/xc32-gcc" \
+            -DCMAKE_CXX_COMPILER="$XC32_BIN/xc32-g++" \
+            -DCMAKE_ASM_COMPILER="$XC32_BIN/xc32-gcc" \
+            -DCMAKE_AR="$XC32_BIN/xc32-ar" \
+            -DOBJCOPY="$XC32_BIN/xc32-objcopy" \
+            -DOBJDUMP="$XC32_BIN/xc32-objdump" \
+            -DMP_BIN2HEX="$XC32_BIN/xc32-bin2hex" \
+            -DPACK_REPO_PATH="$PACK_REPO_PATH"
+      
       - name: Build firmware
         run: cmake --build _build/SAMD21_exploreProTEst/default 
 
-      - name: Upload build output
-        if: success()
+      - name: Upload firmware
         uses: actions/upload-artifact@v4
         with:
           name: samd21-firmware
           path: |
-            /home/runner/work/SAMD21_VScode/SAMD21_VScode/*.hex
-            /home/runner/work/SAMD21_VScode/SAMD21_VScode/*.elf
+            out/SAMD21_exploreProTEst/default.elf
+            out/SAMD21_exploreProTEst/default.hex
+            out/SAMD21_exploreProTEst/default.bin
           if-no-files-found: error
